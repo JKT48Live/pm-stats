@@ -1,6 +1,6 @@
 ## Weekly JKT48 PM Ranking
 
-Update: 2026-12-29 02:09:20  
+Update: 2026-12-29 10:26:33  
 Week range: 2026-12-21 → 2026-12-27
 
 Data source: JKT48 PM App
@@ -64,6 +64,6 @@ Data source: JKT48 PM App
 | 55 | Michie JKT48 | 11/week | 55 |
 | 56 | Eli JKT48 | 4/week | 56 |
 | 57 | Gendis JKT48 | 0/week | 57 |
-| 66 | Cathy JKT48 | 0/week | 66 |
-| 69 | Auwia JKT48 | 0/week | 69 |
-| 70 | Freya JKT48 | 0/week | 70 |
+| 58 | Cathy JKT48 | 0/week | 66 |
+| 59 | Auwia JKT48 | 0/week | 69 |
+| 60 | Freya JKT48 | 0/week | 70 |
